@@ -205,14 +205,9 @@ h1 { font-size: clamp(2.4rem, 4vw, 3.8rem); margin-bottom: 16px; }
   object-fit: contain;
   filter: drop-shadow(0 24px 24px rgb(58 51 46 / .2));
 }
-.hero__stage img[data-product="exfoliante"] { height: 90%; }
+.hero__stage img[data-product="exfoliante"],
+.hero__stage img[data-product="gel"] { height: 90%; }
 .hero__stage img[data-product="aceite"] { height: 72%; }
-.hero__stage img[data-product="gel"] {
-  /* desvanece el corte inferior del brazo */
-  -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 99%);
-          mask-image: linear-gradient(to bottom, #000 84%, transparent 99%);
-  filter: none;
-}
 
 /* ---------- Paso 4: transición de vidrio ---------- */
 .lens {
