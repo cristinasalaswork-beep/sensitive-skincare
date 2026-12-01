@@ -43,7 +43,7 @@
       benefit: "Hidratación ligera para el día a día",
       role: "Uso frecuente · Hidratación ligera",
       image: "Assets/img/web/gel-aloe.png",
-      alt: "Mano sosteniendo el tubo verde del gel hidratante de aloe vera Sensitive, 150 mL"
+      alt: "Tubo verde del gel hidratante de aloe vera Sensitive, 150 mL"
     },
     {
       id: "aceite",
