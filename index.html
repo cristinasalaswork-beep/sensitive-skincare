@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sensitive Skincare | Cuidado facial, sin complicaciones</title>
+  <meta name="description" content="Marca panameña de cuidado cosmético para piel sensible: espuma limpiadora, exfoliante, gel hidratante de aloe y aceite facial.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <header class="site-header">
+    <a class="logo" href="#inicio">
+      <img src="Assets/img/web/logo.png" alt="Sensitive Skincare Specialist, ir al inicio" width="1780" height="450">
+    </a>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <!-- Paso 5: texto gigante de fondo (decorativo) -->
+      <div class="hero__giant" aria-hidden="true"><span id="giant-text"></span></div>
+
+      <!-- Paso 6: partículas -->
+      <canvas id="particles" class="hero__particles" aria-hidden="true"></canvas>
+
+      <div class="hero__info" id="product-info" aria-live="polite" aria-atomic="true">
+        <p class="eyebrow">Cuidado facial, sin complicaciones</p>
+        <h1 class="reveal" id="product-name"></h1>
+        <p class="benefit reveal" id="product-benefit"></p>
+        <p class="role reveal" id="product-role"></p>
+        <p class="price reveal"><strong id="product-price"></strong> <span id="product-size"></span></p>
+        <div class="reveal"><a class="button" id="buy-button" href="https://wa.me/50765532747">Comprar ahora</a></div>
+      </div>
+
+      <figure class="hero__stage">
+        <div class="stage__tilt">
+          <div class="stage__float">
+            <div class="stage__product">
+              <img id="product-image" src="Assets/img/web/limpiador.png" alt="">
+            </div>
+          </div>
+        </div>
+      </figure>
+
+      <aside class="hero__picker" id="productos">
+        <p class="intro">Cuatro productos, una rutina flexible. Puedes comenzar con uno o dos, sin una rutina obligatoria.</p>
+        <div class="thumbs" id="thumbs" role="group" aria-label="Elige un producto"></div>
+      </aside>
+
+      <noscript><p class="noscript">Activa JavaScript para ver los productos.</p></noscript>
+    </section>
+
+    <section class="about" id="nosotros">
+      <h2>Nosotros</h2>
+      <p>Somos una marca panameña enfocada en el cuidado cosmético de piel sensible.</p>
+      <p>Nacimos para ofrecer una rutina facial sencilla, accesible y transparente a personas cuya piel se enrojece con facilidad ante productos demasiado fuertes.</p>
+      <ul class="values">
+        <li>Productos de formulación simple</li>
+        <li>Comunicación honesta</li>
+        <li>Atención cercana</li>
+      </ul>
+      <p class="about__note">Elaboración en Panamá con proveedores certificados.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <p>Contacto</p>
+    <p>Escríbenos por WhatsApp: <a href="https://wa.me/50765532747" target="_blank" rel="noopener">+507 6553-2747</a></p>
+    <ul class="social">
+      <li hidden><a id="link-instagram" href="#contacto"><img src="Assets/icons/instagram-trim.svg" alt="Instagram de Sensitive Skincare" width="24" height="24"></a></li>
+      <li><a id="link-whatsapp" href="https://wa.me/50765532747"><img src="Assets/icons/whatsapp-trim.svg" alt="WhatsApp de Sensitive Skincare" width="24" height="24"></a></li>
+    </ul>
+    <p class="copyright">© 2026 Sensitive Skincare</p>
+  </footer>
+
+  <!-- velo de vidrio: difumina toda la pantalla al cambiar de producto -->
+  <div class="lens" aria-hidden="true"><span class="lens__sheen"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
